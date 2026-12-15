@@ -86,9 +86,8 @@ It is recommended to go through the following tutorials and excercises (one per 
 In case you want to explore further topics and methods, there are more tutorials and excercises available:
 
 * Theme 1
-    * Tutorial 2: [Exploring a Sentinel-2 time series using QGIS and the GEE Timeseries Explorer plugin](./01_principles_of_remote_sensing_time_series/T1_QGIS_GEE_TS_Explorer.md)
-    * Tutorial 3: [Explore temporal profiles of a vegetation index in Python with pandas](./01_principles_of_remote_sensing_time_series/T1_spectral-temporal_profiles.md)
-    * Tutorial 4: [Exploring and processing a Sentinel-2 time series using the GRASS GIS temporal framework](./01_principles_of_remote_sensing_time_series/T1_GRASS_raster_time_series.md)
+    * Tutorial 2: [Explore temporal profiles of a vegetation index in Python with pandas](./01_principles_of_remote_sensing_time_series/T1_spectral-temporal_profiles.md)
+    * Tutorial 3: [Exploring and processing a Sentinel-2 time series using the GRASS GIS temporal framework](./01_principles_of_remote_sensing_time_series/T1_GRASS_raster_time_series.md)
 * Theme 2
     * Tutorial 2: [Google Earth Engine (GEE) in Python](./02_large_time_series_datasets_in_remote_sensing/T2_GEE_s2cloudless_v03_export_time_series.ipynb), showing how to use the GEE cloud computing environment and its Python API for accessing, cloud-masking and downloading a Sentinel-2 time series.
     * Excercise: [Search and load Landsat data to QGIS via a STAC API](./02_large_time_series_datasets_in_remote_sensing/02_large_time_series_datasets_in_remote_sensing.md#excercise)
