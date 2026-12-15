@@ -319,30 +319,14 @@ Extent, resolution, and scale of remote sensing time series: Which statement is 
 This [Jupyter notebook](./T1_S2_xarray.ipynb) introduces Python's [`xarray`](https://docs.xarray.dev/en/stable/#), a package for processing large multi-dimensional arrays ([Hoyer and Hamman 2017](https://doi.org/10.5334/jors.148)) and shows how to use it for handling and analysing a Sentinel-2 image time series. The next themes will build on this tutorial, as they use xarray as well (but they also repeat some explanations).
 
 
-### Tutorial 2 (optional): Exploring a Sentinel-2 time series using QGIS and the GEE Timeseries Explorer plugin
-
-As a straightforward option to access huge collections of Earth observation data we try out the [QGIS GEE Timeseries Explorer](https://geetimeseriesexplorer.readthedocs.io/en/latest/index.html) plugin ([Rufin et al. 2021](https://doi.org/10.5194/isprs-archives-XLVI-4-W2-2021-155-2021)).
-
-Overview:
-
-* Load a few points as geopackage or shapefile (download from the course data repository as `T1_sample_points_001.gpkg` or digitize your own points in a new layer in QGIS) and browse for S2 cloud-free NDVI time series data at these points
-* Query NDVI data for a defined time period and for a defined area-of-interest
-* Visualize search result: time series plot and single scenes
-* Apply a reducer to aggregate data to temporal units
-* Visualize aggregated data
-* Optionally continue with Tutorial 3: Download temporal profiles as raw text and import them to Python
-
-For more detailed explanations see [this tutorial](./T1_QGIS_GEE_TS_Explorer.md) and the [official plugin documentation](https://geetimeseriesexplorer.readthedocs.io/en/latest/index.html).
-
-
-### Tutorial 3 (optional): Explore temporal profiles of a vegetation index in Python with pandas
+### Tutorial 2 (optional): Explore temporal profiles of a vegetation index in Python with pandas
 
 Export temporal profiles of a vegetation index from GEE via QGIS and explore them in Python
 
 In [this tutorial](./T1_spectral-temporal_profiles.md) we explore temporal profiles of Sentinel-2 Normalized Difference Vegetation Index (NDVI). Sample points for different landcover classes are used. They are all located around the village of Obergurgl (Central Alps, Tyrol, Austria).
 
 
-### Tutorial 4 (optional): Exploring and processing a Sentinel-2 time series using the GRASS GIS temporal framework
+### Tutorial 3 (optional): Exploring and processing a Sentinel-2 time series using the GRASS GIS temporal framework
 
 [This tutorial](./T1_GRASS_raster_time_series.md) shows how an entire workflow for Sentinel-2 optical image time series can be implemented in GRASS GIS. This includes the search and download of scenes from the Copernicus Open Access Hub, a number of preparatory steps within the GRASS GIS temporal framework and, finally, the exploration and analysis of a Space-Time Raster Dataset (STRDS).
 
